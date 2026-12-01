@@ -1,5 +1,5 @@
 # Formula for a personal tap (brew tap focsd/tap && brew install backfill).
-# After each PyPI release: update `url` and `sha256` from https://pypi.org/pypi/backfill/<version>/json (the sdist entry).
+# After each PyPI release: update `url` and `sha256` from the sdist entry of pypi.org/pypi/backfill/<version>/json.
 class Backfill < Formula
   include Language::Python::Virtualenv
 
