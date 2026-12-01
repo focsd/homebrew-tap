@@ -5,7 +5,7 @@ class Backfill < Formula
 
   desc "Keeps every Claude Code and Codex session of a project in the project itself"
   homepage "https://pypi.org/project/backfill/"
-  url "https://files.pythonhosted.org/packages/source/b/backfill/backfill-0.2.0.tar.gz"
+  url "https://files.pythonhosted.org/packages/source/b/backfill/backfill-0.3.0.tar.gz"
   sha256 "REPLACE_WITH_SHA256_OF_THE_SDIST"
   license "MIT"
 
