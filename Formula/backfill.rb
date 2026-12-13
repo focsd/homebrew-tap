@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Dausuva Labs
+
 # Formula for a personal tap (brew tap focsd/tap && brew install backfill).
 # After each PyPI release: update `url` and `sha256` from the sdist entry of pypi.org/pypi/backfill/<version>/json.
 class Backfill < Formula
@@ -5,9 +8,9 @@ class Backfill < Formula
 
   desc "Keeps every Claude Code and Codex session of a project in the project itself"
   homepage "https://github.com/focsd/backfill"
-  url "https://files.pythonhosted.org/packages/15/d9/06b2d7d679a34503bfb735dcd75776ffb4d34b27d96aad7d4d7abf20559e/backfill-0.3.0.tar.gz"
-  sha256 "ba31ea3b99fa62a1b68cf8e7b1c7d7848a6fd71ba3c3989dff1006915fc04c3a"
-  license "MIT"
+  url "https://files.pythonhosted.org/packages/60/54/2dc477fb7b9a4fb35080e84274a6e1949deb643879ebdf1309585f0a1738/backfill-0.4.0.tar.gz"
+  sha256 "61989745fa6a565380a76338690543316fcaa87e1a9a772ef9465c9c7e483e64"
+  license "Apache-2.0"
 
   depends_on "python@3.13"
 
