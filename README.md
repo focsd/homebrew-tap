@@ -10,7 +10,6 @@ backfill install           # once: hooks into Claude Code and Codex
 
 Formulae: `backfill` (https://github.com/focsd/backfill). Support: support@focsd.com
 
-**Status: pre-release.** The formula installs from the PyPI source archive, which does not exist before the first release, so `brew install backfill`
-fails until then (its `sha256` is still a placeholder). Install with `pipx install git+https://github.com/focsd/backfill` meanwhile.
+The formula installs the PyPI source archive of the current release (0.4.0, Apache-2.0). `pipx install backfill` or `uv tool install backfill` work as well.
 
 After `brew upgrade backfill`, run `backfill install` once more to refresh the hooks' copy in `~/.backfill/`.
